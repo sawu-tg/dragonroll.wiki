@@ -1,1 +1,1 @@
-[TBD]
+This page should contain information about classes, game functions and features.
