@@ -1,1 +1,0 @@
-This page should contain a roadmap of general features, as well as planned features and to-be-made features.
