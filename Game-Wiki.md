@@ -1,1 +1,9 @@
-This page should contain information about classes, game functions and features.
+### Classes
+* Assassin
+* Manaweaver
+* White Priest
+* Hunter
+* Herbalist
+* Defender
+* Knight-Commander
+* Black Priest
