@@ -1,5 +1,5 @@
 ### Classes
-* Assassin
+* [Assassin](https://github.com/sawu-tg/dragonroll/wiki/Assassin)
 * Manaweaver
 * White Priest
 * Hunter
