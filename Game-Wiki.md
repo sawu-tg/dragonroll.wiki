@@ -7,3 +7,6 @@
 * [Defender](https://github.com/sawu-tg/dragonroll/wiki/Defender)
 * [Knight-Commander](https://github.com/sawu-tg/dragonroll/wiki/Knight-Commander)
 * [Black Priest](https://github.com/sawu-tg/dragonroll/wiki/Black-Priest)
+
+### Game Information
+* [Roleplaying Information](https://github.com/sawu-tg/dragonroll/wiki/Role-playing-information)
