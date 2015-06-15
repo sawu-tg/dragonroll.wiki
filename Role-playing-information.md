@@ -1,1 +1,1 @@
-TBA
+[World Story](https://github.com/sawu-tg/dragonroll/wiki/Story)
