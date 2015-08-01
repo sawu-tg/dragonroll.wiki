@@ -18,5 +18,14 @@
 
 ![Hotbar](https://dl.dropboxusercontent.com/u/1513925/drdist/hotbar.png)<br>The Hotbar, you can drag spells to here and quickly cast them with 1 - 9, or Q/E and spacebar.<br>
 
-![Actions bar](https://dl.dropboxusercontent.com/u/1513925/drdist/Actions.png)<br>The Action Buttons, From top left to bottom right: Throw Object, Store Item, Drop Item, Leap at, Pickup object, Drop Object, Use Item, Switch Intent and Toggle Dual Wielding 
+![Actions bar](https://dl.dropboxusercontent.com/u/1513925/drdist/Actions.png)<br>The Action Buttons, From top left to bottom right: 
+**Throw Object** Throws a lifted object, or kicks a nearby object.<br>
+**Store Item** Puts your active hand item into your inventory.<br>
+**Drop Item** Drops your currently held item.<br>
+**Leap at** Allows you to a select a target to which you will jump to.<br>
+**Pickup object** Picks up a nearby object.<br>
+**Drop Object** Drops the object you are carrying.<br>
+**Use Item** Performs the self-function of your active hand's item.<br>
+**Switch Intent** Rotates between the four intents, allowing you to do different things.<br>
+**Toggle Dual Wielding** Toggles using both weapons for combat. 
 
