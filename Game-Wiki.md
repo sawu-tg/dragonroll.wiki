@@ -10,3 +10,4 @@
 
 ### Game Information
 * [Roleplaying Information](https://github.com/sawu-tg/dragonroll/wiki/Role-playing-information)
+* [Game Controls](https://github.com/sawu-tg/dragonroll/wiki/Game-Controls)
